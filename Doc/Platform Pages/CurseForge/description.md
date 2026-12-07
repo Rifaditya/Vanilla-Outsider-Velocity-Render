@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&amp;logo=fabric" alt="Requires Fabric API"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/dasik-library"><img src="https://img.shields.io/badge/Requires-Dasik_Library-purple?style=for-the-badge" alt="Requires Dasik Library"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/dasik-libary"><img src="https://img.shields.io/badge/Requires-Dasik_Library-purple?style=for-the-badge" alt="Requires Dasik Library"></a>
   <img src="https://img.shields.io/badge/Language-Java_17%20%7C%2021%20%7C%2025-orange?style=for-the-badge&amp;logo=java" alt="Java 17 | 21 | 25">
   <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License GPLv3">
   <img src="https://img.shields.io/badge/Minecraft-1.20.1%20--%2026.3-brightgreen?style=for-the-badge" alt="Minecraft 1.20.1 - 26.3">
