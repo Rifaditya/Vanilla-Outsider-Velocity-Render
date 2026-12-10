@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.velocityrender.client.compat.adapter;
 
 import net.vanillaoutsider.velocityrender.math.LODTrajectoryCalculator.LODTrajectoryState;

@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.velocityrender.sidedness;
 
 import org.junit.jupiter.api.DisplayName;
@@ -38,8 +37,8 @@ public class VelocityRenderSidednessContractTest {
                 String normalized = file.toString().replace('\\', '/');
                 String content = Files.readString(file, StandardCharsets.UTF_8);
 
-                assertTrue(content.startsWith("// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3"),
-                        "Missing GPLv3 license header on line 1 in: " + normalized);
+                assertFalse((content).startsWith("// Copyright") || (content).contains("GNU GPLv3"),
+                        "Stale per-file copyright/license header on line 1 in: " + normalized);
 
                 if (normalized.contains("/client/")) {
                     continue;
