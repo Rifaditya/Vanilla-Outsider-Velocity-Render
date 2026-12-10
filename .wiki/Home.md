@@ -94,4 +94,4 @@ Every supported version features four dedicated subsystem engineering domains:
 - **Source Code Repository**: [GitHub Repository](https://github.com/Rifaditya/Vanilla-Outsider-Velocity-Render)
 - **Official Mod Distribution**: [Modrinth Project](https://modrinth.com/mod/velocity-render)
 - **Author Attribution**: Developed and maintained by **Dasik (Rifaditya)**
-- **License**: [GNU General Public License v3.0 (GPLv3)](https://github.com/Rifaditya/Vanilla-Outsider-Velocity-Render/blob/main/LICENSE)
+- **License**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)

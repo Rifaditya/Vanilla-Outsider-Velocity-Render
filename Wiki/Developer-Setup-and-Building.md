@@ -97,9 +97,6 @@ Run the test suite standalone:
 
 ## 🏛️ Engineering Standards & Code Hygiene
 
-1. **License Header**: Every `.java` file must include the exact header:
-   ```java
-   // Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
-   ```
+1. **Source Hygiene**: Java files omit per-file line-1 headers; licensing lives in root `LICENSE` and mod manifests (**DSRL v1.0**).
 2. **1 File 1 Purpose**: Classes, helpers, and mixins focus strictly on one cohesive responsibility.
 3. **Zero Allocation in Hot Paths**: Render polling runs inside worker threads at 1000+ Hz. Never allocate objects (`new`, lambdas) inside `AnisotropicDistanceHelper.calculateBiasedDistanceSqr`.
