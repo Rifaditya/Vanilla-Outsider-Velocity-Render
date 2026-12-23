@@ -1,7 +1,7 @@
 # Release Queue: Velocity Render
 
 - [x] **1.0.0+26.3** — Genesis production release: velocity-biased chunk meshing and server predictive generation.
-- [ ] **1.1.0+26.3** — Step 1: Turn-Arc Math Engine and directional fan-out algorithms (BL-VR-001).
+- [x] **1.1.0+26.3** — Step 1: Turn-Arc Math Engine and directional fan-out algorithms (BL-VR-001).
 - [ ] **1.1.1+26.3** — Step 2: Dynamic GameRule & 11-Language Localization Parity (BL-VR-001).
 - [ ] **1.1.2+26.3** — Step 3: Server Predictive Arc Corridor Integration (BL-VR-001).
 - [ ] **1.1.3+26.3** — Step 4: Brigadier Command Suite & Diagnostics (BL-VR-001).
