@@ -1,0 +1,41 @@
+# Release Queue: Velocity Render (MC 26.4.1)
+
+- [ ] **1.0.0+26.4.1** — Backfill (`f429dee`): Genesis production release: velocity-biased chunk meshing and server predictive generation.
+- [ ] **1.1.0+26.4.1** — Backfill (`4d29c01`): Step 1: Turn-Arc Math Engine and directional fan-out algorithms (BL-VR-001).
+- [ ] **1.1.1+26.4.1** — Backfill (`ec77b3e`): Step 2: Dynamic GameRule & 11-Language Localization Parity (BL-VR-001).
+- [ ] **1.1.2+26.4.1** — Backfill (`49a6be4`): Step 3: Server Predictive Arc Corridor Integration (BL-VR-001).
+- [ ] **1.1.3+26.4.1** — Backfill (`2a9043b`): Step 4: Brigadier Command Suite & Diagnostics (BL-VR-001).
+- [ ] **1.2.0+26.4.1** — Backfill (`4934015`): Step 1: Symmetrical Vertical Pitch Bias Math (BL-VR-002).
+- [ ] **1.2.1+26.4.1** — Backfill (`19118b3`): Step 2: Dynamic Vertical Lookahead GameRule & Localization (BL-VR-002).
+- [ ] **1.2.2+26.4.1** — Backfill (`79673ca`): Step 3: Server Altitude Trigger & Vertical Gating (BL-VR-002).
+- [ ] **1.2.3+26.4.1** — Backfill (`159d7c5`): Step 4: Telemetry Diagnostics & Command Suite (BL-VR-002 Finale).
+- [ ] **1.3.0+26.4.1** — Backfill (`b567587`): Step 1: Fair Allocation Math & Ticket Quota Engine (BL-VR-003).
+- [ ] **1.3.1+26.4.1** — Backfill (`e9b26dc`): Step 2: Dynamic GameRule & 11-Language Localization Parity (BL-VR-003).
+- [ ] **1.3.2+26.4.1** — Backfill (`e474381`): Step 3: Server-Wide Multi-Player Ticket Gating (BL-VR-003).
+- [ ] **1.3.3+26.4.1** — Backfill (`04826e8`): Step 4: Diagnostic Command Suite & Multi-Player Telemetry (BL-VR-003 Finale).
+- [ ] **1.4.0+26.4.1** — Backfill (`1cbae16`): Step 1: Diagnostic Formatter Math & State Engine (BL-VR-004).
+- [ ] **1.4.1+26.4.1** — Backfill (`73d2f46`): Step 2: 10-Tick Telemetry Caching, F3+F6 DebugScreenEntry & GameRule (BL-VR-004).
+- [ ] **1.4.2+26.4.1** — Backfill (`6b09275`): F3 Debug Screen Overlay & F3+F6 Debug Options Integration.
+- [ ] **1.4.3+26.4.1** — Backfill (`cdee038`): In-Game Command Suite Controls & Diagnostic Milestone.
+- [ ] **1.5.0+26.4.1** — Backfill (`fa312c5`): Step 1: Pure Scaling Math & Reach Scaler (BL-VR-005).
+- [ ] **1.5.1+26.4.1** — Backfill (`c064030`): Step 2: Dynamic GameRules & 12-Language Parity (BL-VR-005).
+- [ ] **1.5.2+26.4.1** — Backfill (`b14c337`): Step 3: Dynamic Sparse Delta & Conventional Tag Hub (BL-VR-005).
+- [ ] **1.5.3+26.4.1** — Backfill (`483bdcd`): Step 4: Server Predictive Generation Dimension Gating (BL-VR-005).
+- [ ] **1.5.4+26.4.1** — Backfill (`8784630`): Step 5: Brigadier Command Controls & Telemetry (BL-VR-005 Finale).
+- [ ] **1.6.0+26.4.1** — Backfill (`7b30a42`): Step 1: Pure LOD Trajectory Math Engine (BL-VR-006).
+- [ ] **1.6.1+26.4.1** — Backfill (`2f7b9ff`): Step 2: Dynamic GameRule & 12-Language Localization Parity (BL-VR-006).
+- [ ] **1.6.2+26.4.1** — Backfill (`5433b6f`): Step 3: Soft-Reflection LOD Compatibility Hub & Public API (BL-VR-006).
+- [ ] **1.6.3+26.4.1** — Backfill (`d3371f4`): Step 4: Client Tick Integration & Broadcasting (BL-VR-006).
+- [ ] **1.6.4+26.4.1** — Backfill (`91ebe54`): Step 5: Brigadier Command Controls & Telemetry (BL-VR-006 Finale).
+- [ ] **1.7.0+26.4.1** — Backfill (`fc82023`): Step 1: Optional GUI Dependencies & Config Model (BL-VR-007).
+- [ ] **1.7.1+26.4.1** — Backfill (`cc9aafa`): Step 2: 12-Language GUI Localization Parity (BL-VR-007).
+- [ ] **1.7.2+26.4.1** — Backfill (`e04f5ed`): Step 3: YACL Screen Factory & Smart Sliders (BL-VR-007).
+- [ ] **1.7.3+26.4.1** — Backfill (`682ceb2`): Step 4: ModMenu Entrypoint & Reflection Loader (BL-VR-007).
+- [ ] **1.7.4+26.4.1** — Backfill (`07ce986`): Step 5: Runtime State Synchronization & ModMenu Verification (BL-VR-007 Finale).
+- [ ] **1.8.0+26.4.1** — Backfill (`bf20d45`): Step 1: Dynamic GameRules Uncapping & Safe Saturated Bounds (BL-VR-009).
+- [ ] **1.8.1+26.4.1** — Backfill (`4acdb8f`): Step 2: Brigadier Command Suite Uncapping & Non-Blocking Advisory Warnings (BL-VR-009).
+- [ ] **1.8.2+26.4.1** — Backfill (`0eb2a9b`): Step 3: Fully Uncapped Client Lead Offset & Telemetry (BL-VR-009).
+- [ ] **1.8.3+26.4.1** — Backfill (`9b9682f`): Step 4: Dynamic Forward Reach & Dimension Scaling (BL-VR-009).
+- [ ] **1.8.4+26.4.1** — Backfill (`02298f2`): Step 5: Ergonomic YACL Sliders & Project Ledger Parity (BL-VR-009 Finale).
+- [ ] **1.8.5+26.4.1** — Backfill (`7ce17d6`): Step 1: Adopt Pillar 5 Sidedness & Mixin Contract Verification Suite (BL-VR-012).
+- [ ] **1.8.6+26.4.1** — Minecraft 26.4.1 Anchor 7 port (`BL-VR-022`): `DebugScreenEntriesMixin`, `VelocityRenderCommand`, `SuggestionBox`, `dasik-library-fabric`, `DSRL v1.0`.
