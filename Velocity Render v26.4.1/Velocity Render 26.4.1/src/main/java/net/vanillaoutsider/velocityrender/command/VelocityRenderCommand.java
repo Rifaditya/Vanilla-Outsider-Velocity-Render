@@ -218,7 +218,12 @@ public final class VelocityRenderCommand {
         float serverMspt = (float) source.getServer().getAverageTickTimeNanos() / (float) TimeUtil.NANOSECONDS_PER_MILLISECOND;
         float approxTps = Math.min(20.0f, 1000.0f / Math.max(1.0f, serverMspt));
         int dynamicReach = VelocityTicketManager.getLastDynamicReach();
-        boolean clientBias = ClientVelocityTracker.activeBias;
+        boolean isClientEnv = false;
+        try {
+            isClientEnv = net.fabricmc.loader.api.FabricLoader.getInstance().getEnvironmentType() == net.fabricmc.api.EnvType.CLIENT;
+        } catch (Throwable ignored) {
+        }
+        boolean clientBias = isClientEnv ? ClientVelocityTracker.activeBias : false;
 
         ResourceKey<Level> dimKey = level.dimension();
         String dimName = dimKey.identifier().toString();
@@ -239,10 +244,15 @@ public final class VelocityRenderCommand {
         final int currentMaxReach = maxReachInDim;
 
         boolean lodHooks = VelocityRenderGameRules.isLodTrajectoryHooksEnabled(level);
-        String lodSummary = LODCompatManager.getIntegrationSummary();
-        LODTrajectoryState traj = LODCompatManager.getActiveTrajectory();
-        double lodLead = (traj != null && traj.active()) ? traj.leadDistance() : 0.0;
-        String lodStateStr = (traj != null && traj.active()) ? "§a[TRANSMITTING]" : "§7[IDLE]";
+        String lodSummary = "N/A (Dedicated Server)";
+        double lodLead = 0.0;
+        String lodStateStr = "§7[DEDICATED]";
+        if (isClientEnv) {
+            lodSummary = LODCompatManager.getIntegrationSummary();
+            LODTrajectoryState traj = LODCompatManager.getActiveTrajectory();
+            lodLead = (traj != null && traj.active()) ? traj.leadDistance() : 0.0;
+            lodStateStr = (traj != null && traj.active()) ? "§a[TRANSMITTING]" : "§7[IDLE]";
+        }
 
         final boolean lodEnabled = lodHooks;
         final String currentLodSummary = lodSummary;
